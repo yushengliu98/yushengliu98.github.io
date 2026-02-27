@@ -1,0 +1,73 @@
+.u-section-1 .u-sheet-1 {
+  min-height: 1275px;
+}
+
+.u-section-1 .u-text-1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 36px 62px 0;
+}
+
+.u-section-1 .u-text-2 {
+  font-size: 1rem;
+  margin: 17px 0 0;
+}
+
+.u-section-1 .u-text-3 {
+  line-height: 1.6;
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin: 61px 0 0;
+}
+
+.u-section-1 .u-text-4 {
+  font-size: 1rem;
+  margin: 9px 0;
+}
+
+@media (max-width: 1199px) {
+  .u-section-1 .u-text-1 {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .u-section-1 .u-text-1 {
+    margin-top: 73px;
+  }
+
+  .u-section-1 .u-text-4 {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 1987px;
+  }
+
+  .u-section-1 .u-text-1 {
+    font-size: 1.1111111111111112rem;
+    width: auto;
+    margin-top: 11px;
+  }
+
+  .u-section-1 .u-text-2 {
+    width: auto;
+    font-size: 0.75rem;
+    margin-top: 12px;
+  }
+
+  .u-section-1 .u-text-3 {
+    width: auto;
+    margin-top: 39px;
+  }
+
+  .u-section-1 .u-text-4 {
+    width: auto;
+    font-size: 0.75rem;
+    margin-top: 11px;
+    margin-bottom: 20px;
+  }
+}
